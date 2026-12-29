@@ -1,6 +1,6 @@
 cask "agentyear" do
-  version "0.1.1"
-  sha256 "016202af89a760c9f4207404280c23d9258bf1517581e9d75967042d31ac6ff0"
+  version "0.1.2"
+  sha256 "b67e42ab59a352a67361007d70a39ccebbce693b989bc8476c8490d2cb56f75a"
 
   url "https://github.com/JASON-QWeb/AgentYear/releases/download/v#{version}/AgentYear-#{version}-universal.dmg"
   name "AgentYear"
